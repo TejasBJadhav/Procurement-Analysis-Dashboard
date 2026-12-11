@@ -87,7 +87,7 @@ This dashboard helps organizations:
 ## 📸 Dashboard Screenshots
 
 ### Procurement Overview
-![Procurement Overview](Screenshots/Overview.webp)
+![Procurement Overview](Overview.png)
 
 ### Spend & Purchase
 ![Spend and Purchase](Screenshots/Spend%20%26%20Purchase.webp)
