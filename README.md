@@ -90,7 +90,7 @@ This dashboard helps organizations:
 ![Procurement Overview](Overview.png)
 
 ### Spend & Purchase
-![Spend and Purchase](Spend & Purchase.png)
+![Spend and Purchase](Spend&Purchase.png)
 
 ## 🚀 Project Outcome
 
