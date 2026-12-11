@@ -1,56 +1,100 @@
 # 📊 Procurement Analysis Dashboard | Power BI
 
 ## 📌 Project Overview
-The Procurement Analysis Dashboard is an interactive Power BI project designed to analyze procurement operations, purchase orders, supplier performance, spending patterns, and purchasing trends.
 
-The dashboard helps businesses monitor procurement activities, evaluate supplier performance, identify cost-saving opportunities, and make data-driven purchasing decisions.
+The **Procurement Analysis Dashboard** is an interactive business intelligence solution developed using Microsoft Power BI to analyze procurement spending, purchase orders, supplier-related activities, budget utilization, and purchasing performance.
+
+The dashboard provides actionable insights into procurement operations, helping businesses monitor spending, track purchase order performance, evaluate departmental expenses, and identify opportunities for cost optimization.
 
 ## 🎯 Project Objectives
-- Analyze total procurement spending and purchase order trends.
-- Monitor supplier performance and purchasing activities.
-- Track average purchase order value and procurement costs.
-- Identify top-performing suppliers and product categories.
-- Evaluate procurement efficiency and spending patterns.
-- Support better procurement planning and decision-making.
 
-## 📈 Key KPIs
-- Total Procurement Spend
+- Monitor overall procurement spending and budget utilization.
+- Analyze purchase order trends and purchasing activities.
+- Evaluate on-time delivery and purchase order status.
+- Identify high-spending departments and procurement categories.
+- Track discounts, taxes, overdue payments, and cancellations.
+- Analyze regional and departmental procurement performance.
+
+## 📊 Dashboard Pages
+
+### 1. Procurement Overview
+Provides a high-level overview of procurement performance and spending.
+
+**Key KPIs:**
+- Total Spend
+- Budget Utilisation %
 - Total Purchase Orders
-- Average PO Value
-- Total Suppliers
-- Total Quantity Purchased
-- Supplier Performance
+- On-Time Delivery %
+- Discount Received
 
-## 📊 Dashboard Features
-- Interactive slicers and filters.
-- KPI cards for important procurement metrics.
-- Supplier-wise procurement analysis.
-- Purchase order trend analysis.
-- Category-wise spending analysis.
-- Dynamic data visualization.
-- User-friendly dashboard navigation.
+**Key Visualizations:**
+- Monthly Spend Trend
+- Budget vs. Actual Spend by Department
+- Spend by Procurement Category
+- Spend by Facility Location
+- Purchase Order Status Breakdown
+- Monthly Discount Trend
+
+### 2. Spend & Purchase
+Focuses on purchasing activities, spending distribution, and financial performance.
+
+**Key KPIs:**
+- Average Order Value
+- Discount %
+- Overdue Payments
+- Cancellation Rate
+- Tax Amount
+
+**Key Visualizations:**
+- Top 10 Products by Spend
+- Spend by Subcategory
+- Departmental Spend Ranking
+- Spend by Payment Status
+- Spend Managed by Buyer
+- Regional Spend & PO Summary
+
+### 3. Additional Navigation
+- Supplier Performance
+- Glossary
+- Info
 
 ## 🛠️ Tools & Technologies
+
 - **Power BI Desktop** – Dashboard development and visualization.
 - **Power Query** – Data cleaning and transformation.
-- **DAX** – Calculated measures and business metrics.
-- **Data Modeling** – Relationships between procurement tables.
+- **DAX** – Measures, KPIs, and business calculations.
+- **Data Modeling** – Data relationships and model development.
 
-## 💡 Business Insights
-This dashboard helps identify:
-- Suppliers contributing the highest procurement spend.
-- Changes in purchasing trends over time.
-- Categories with the highest procurement costs.
-- Supplier contribution to overall procurement activities.
-- Opportunities to improve procurement efficiency.
+## 🔍 Interactive Features
 
-## 📂 Project Structure
-- `Dataset/` – Source dataset.
-- `Dashboard/` – Power BI report file (.pbix).
-- `Screenshots/` – Dashboard preview images.
+- Dynamic Year and Month filters.
+- Department, Category, and Supplier slicers.
+- Interactive charts and cross-filtering.
+- Custom dashboard navigation.
+- KPI comparisons against Last Year (LY).
+- Year-over-Year (YoY) performance analysis.
+
+## 💡 Business Value
+
+This dashboard helps organizations:
+- Monitor procurement expenditure against budgets.
+- Identify departments and categories with high spending.
+- Track supplier delivery performance.
+- Understand purchasing and payment patterns.
+- Monitor discounts and additional procurement costs.
+- Make informed procurement and cost-management decisions.
+
+## 📸 Dashboard Screenshots
+
+### Procurement Overview
+![Procurement Overview](Screenshots/Overview.webp)
+
+### Spend & Purchase
+![Spend and Purchase](Screenshots/Spend%20%26%20Purchase.webp)
 
 ## 🚀 Project Outcome
-Developed an interactive procurement dashboard that transforms procurement data into meaningful business insights, helping organizations monitor spending, evaluate suppliers, and improve purchasing decisions.
+
+Developed an interactive procurement analytics solution that transforms raw procurement data into meaningful business insights, enabling better spending control, procurement monitoring, and data-driven decision-making.
 
 ---
 
